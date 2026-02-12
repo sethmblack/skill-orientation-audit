@@ -1,12 +1,10 @@
 ---
 name: orientation-audit
-description: Examine the mental models, assumptions, and biases shaping how you or
-  your organization perceives situations. Identify outdated orientations that lead
-  to poor decisions regardless of processing speed.
+description: Examine the mental models, assumptions, and biases shaping how you or your organization perceives situations. Identify outdated orientations that lead to poor decisions regardless of processing speed.
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
 - orientation-audit
 - writing
